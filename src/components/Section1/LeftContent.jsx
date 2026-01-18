@@ -1,12 +1,13 @@
 import React from "react";
 
 import HeroText from "../Section1/HeroText";
-import Arrow from "../Section1/Arrow";
+import ArrowButton from "./ArrowButton";
+
 const LeftContent = () => {
   return (
-    <div className="h-full w-1/4 flex flex-col justify-between">
+    <div className="h-full w-1/4 flex flex-col justify-between  p-8">
       <HeroText />
-      <Arrow />
+      <ArrowButton />
     </div>
   );
 };
