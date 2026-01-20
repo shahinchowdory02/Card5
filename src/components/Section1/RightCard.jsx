@@ -2,7 +2,7 @@ import RightCardContent from "./RightCardContent";
 
 const RightCard = () => {
   return (
-    <article className="relative h-full w-80 overflow-hidden rounded-4xl">
+    <article className="relative h-full shrink-0 w-80 overflow-hidden rounded-4xl">
       {/* Image */}
       <img
         className="h-full w-full object-cover rounded-4xl"
