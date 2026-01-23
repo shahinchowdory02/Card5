@@ -2,7 +2,7 @@ import React from "react";
 
 import { FaArrowRight } from "react-icons/fa";
 
-const RightCardContent = () => {
+const RightCardContent = (props) => {
   return (
     <div>
       <div className="absolute inset-0 rounded-4xl p-10 flex flex-col justify-between ">
@@ -10,7 +10,7 @@ const RightCardContent = () => {
           className="flex h-12 w-12 items-center justify-center rounded-full bg-white
           text-2xl font-semibolds"
         >
-          1
+          {props.id + 1}
         </spen>
 
         <div>
@@ -21,15 +21,17 @@ const RightCardContent = () => {
           {/* Actions */}
           <div className="flex items-center gap-4">
             <button
+              style={{ backgroundColor: props.color }}
               type="button"
-              className="rounded-full bg-blue-600 px-8 py-2 font-medium text-white transition hover:bg-blue-700"
+              className="rounded-full  px-8 py-2 font-medium text-white transition hover:bg-blue-700"
             >
-              Satisfied
+              {props.tag}
             </button>
 
             <button
+              style={{ backgroundColor: props.color }}
               type="button"
-              className="flex h-10 w-10 items-center justify-center rounded-full bg-blue-600 text-white transition hover:bg-blue-700"
+              className="flex h-10 w-10 items-center justify-center rounded-full  text-white transition hover:bg-blue-700"
             >
               <FaArrowRight />
             </button>
