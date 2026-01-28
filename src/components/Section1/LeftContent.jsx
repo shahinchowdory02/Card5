@@ -5,7 +5,7 @@ import ArrowButton from "./ArrowButton";
 
 const LeftContent = () => {
   return (
-    <div className="h-full w-1/4 flex flex-col justify-between  p-8">
+    <div className="h-full w-1/4 flex flex-col justify-between p-8">
       <HeroText />
       <ArrowButton />
     </div>
